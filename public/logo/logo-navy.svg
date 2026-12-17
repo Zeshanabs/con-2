@@ -1,0 +1,9 @@
+<!-- PLACEHOLDER full logo (navy, for ivory backgrounds). Replace with the official file, keeping this filename. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" fill="none">
+  <rect x="4" y="4" width="112" height="112" stroke="#AA784E" stroke-width="2"/>
+  <path d="M26 28 V92 M26 60 L54 28 M34 52 L56 92" stroke="#082B36" stroke-width="5"/>
+  <path d="M62 28 L80 92 L98 28" stroke="#082B36" stroke-width="5"/>
+  <path d="M70 100 L92 20" stroke="#AA784E" stroke-width="6"/>
+  <text x="138" y="66" font-family="Cinzel, Georgia, serif" font-size="38" font-weight="700" fill="#082B36">KHARAL'S</text>
+  <text x="140" y="94" font-family="Montserrat, Arial, sans-serif" font-size="14" letter-spacing="9" fill="#AA784E">VENTURES</text>
+</svg>

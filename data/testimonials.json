@@ -1,0 +1,9 @@
+{
+  "_note": "PLACEHOLDER testimonials. Replace with genuine client reviews (with permission) before launch.",
+  "testimonials": [
+    { "name": "Ahmed R.*", "role": "Bought a 10 Marla house, DHA Phase 2", "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1600&q=70", "rating": 5, "quote": "They checked the title and NOC before we paid a single rupee. The whole transfer was done in a week, with every document explained." },
+    { "name": "Sana K.*", "role": "Built her home in Gulberg Residencia", "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1600&q=70", "rating": 5, "quote": "The cost estimate was honest and the team sent site photos on WhatsApp every week. Our house was handed over on time." },
+    { "name": "Usman T.*", "role": "Sold a plot in B-17", "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=1600&q=70", "rating": 5, "quote": "I listed my plot on Monday and had three serious buyers by Thursday. Clear advice on pricing, no pressure." },
+    { "name": "Mariam A.*", "role": "Rented an apartment, Bahria Enclave", "photo": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=1600&q=70", "rating": 4, "quote": "Quick WhatsApp replies, genuine photos and a fair rental agreement. Exactly what you hope for in Islamabad." }
+  ]
+}

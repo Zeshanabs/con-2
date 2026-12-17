@@ -1,0 +1,14 @@
+{
+  "_note": "SAMPLE tenders / government projects. Replace with real tender references, departments and values before launch.",
+  "tenders": [
+    { "ref": "KV-GOV-2026-014", "title": "Construction of boundary wall & guard rooms", "department": "Capital Development Authority (CDA)*", "location": "Islamabad", "value": "PKR 4.8 Cr*", "year": 2026, "status": "Ongoing" },
+    { "ref": "KV-GOV-2026-011", "title": "Renovation of government school buildings (Phase II)", "department": "Federal Directorate of Education*", "location": "Islamabad Capital Territory", "value": "PKR 2.1 Cr*", "year": 2026, "status": "Awarded" },
+    { "ref": "KV-GOV-2026-019", "title": "Road carpeting & drainage, sector link roads", "department": "Municipal Corporation*", "location": "Rawalpindi", "value": "PKR 7.3 Cr*", "year": 2026, "status": "Bidding" },
+    { "ref": "KV-GOV-2025-032", "title": "Water supply line replacement", "department": "WASA*", "location": "Rawalpindi", "value": "PKR 3.4 Cr*", "year": 2025, "status": "Completed" },
+    { "ref": "KV-GOV-2025-027", "title": "Basic health unit extension block", "department": "Health Department*", "location": "Islamabad Capital Territory", "value": "PKR 1.9 Cr*", "year": 2025, "status": "Completed" },
+    { "ref": "KV-GOV-2025-018", "title": "Office block civil & electrical works", "department": "Pakistan Public Works Department*", "location": "Islamabad", "value": "PKR 5.6 Cr*", "year": 2025, "status": "Completed" },
+    { "ref": "KV-GOV-2026-022", "title": "Park development & street lighting", "department": "CDA Environment Wing*", "location": "Islamabad", "value": "PKR 1.2 Cr*", "year": 2026, "status": "Bidding" }
+  ],
+  "capabilities": ["Civil works (buildings, boundary walls, roads)", "Renovation & rehabilitation", "Water supply & drainage", "Electrical & allied works", "Site supervision & project management"],
+  "registrations": ["SECP CUIN 0369729", "NTN K740698", "PEC registration (category to be confirmed)*", "PPRA / e-PADS vendor (to be confirmed)*"]
+}

@@ -1,0 +1,41 @@
+{
+  "_note": "Company + contact details. Items marked placeholder (*) must be confirmed by the client before launch.",
+  "name": "Kharal's Ventures",
+  "legalName": "KHARAL'S VENTURES (SMC-PRIVATE) LIMITED",
+  "tagline": "Real estate · Construction · Government contracting",
+  "url": "https://www.kharalsventures.com",
+  "phone": "0334-2222661",
+  "phoneIntl": "+923342222661",
+  "whatsapp": "923342222661",
+  "email": "info@kharalsventures.com",
+  "offices": [
+    { "label": "Head Office", "address": "J Block, Gulberg Residencia, Islamabad", "lat": 33.6015, "lng": 73.1642 },
+    { "label": "DHA Office", "address": "Main GT Road near Fresco Sweet, DHA-2, Islamabad", "lat": 33.5318, "lng": 73.1525 }
+  ],
+  "hours": "Mon – Sat, 10:00 am – 7:00 pm",
+  "secp": "SECP CUIN 0369729",
+  "ntn": "NTN K740698",
+  "social": { "facebook": "#", "instagram": "#", "youtube": "#", "linkedin": "#" },
+  "heroStats": [
+    { "value": 500, "suffix": "+", "label": "Verified listings", "placeholder": true },
+    { "value": 24, "suffix": "h", "label": "Response on WhatsApp", "placeholder": false },
+    { "value": 100, "suffix": "%", "label": "Documented deals", "placeholder": false }
+  ],
+  "companyStats": [
+    { "value": 350, "suffix": "+", "label": "Deals closed*" },
+    { "value": 60, "suffix": "+", "label": "Homes built*" },
+    { "value": 25, "suffix": "+", "label": "Govt. projects*" },
+    { "value": 9, "suffix": " yrs", "label": "In Islamabad*" }
+  ],
+  "popularLocations": ["DHA Phase 2", "Gulberg Residencia", "Bahria Enclave", "B-17 Multi Gardens", "Park View City"],
+  "heroImages": {
+    "arch": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70",
+    "tower": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1600&q=70"
+  },
+  "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=70",
+  "agent": {
+    "name": "Kharal's Property Desk",
+    "role": "Verified sales & rentals team",
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1600&q=70"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_note": "Construction rates are PLACEHOLDER estimates per covered sq ft (PKR). Update to current market rates before launch.",
+  "finishLevels": [
+    { "id": "grey", "label": "Grey structure", "rate": 3400, "desc": "Frame, walls, roof, conduits" },
+    { "id": "standard", "label": "Standard finish", "rate": 5600, "desc": "Local tiles, fittings, paint" },
+    { "id": "premium", "label": "Premium finish", "rate": 7400, "desc": "Upgraded materials & fittings" },
+    { "id": "luxury", "label": "Luxury finish", "rate": 9800, "desc": "Imported fittings, smart home" }
+  ],
+  "plotSizes": [
+    { "label": "5 Marla", "sqftPerFloor": 1100 },
+    { "label": "7 Marla", "sqftPerFloor": 1500 },
+    { "label": "10 Marla", "sqftPerFloor": 2000 },
+    { "label": "1 Kanal", "sqftPerFloor": 3800 },
+    { "label": "2 Kanal", "sqftPerFloor": 7000 }
+  ],
+  "services": [
+    { "icon": "home", "title": "Turnkey homes", "text": "Design, approvals, grey structure and finishing — one contract, one team." },
+    { "icon": "layers", "title": "Grey structure", "text": "Engineer-supervised frame, masonry and roofing with material test reports." },
+    { "icon": "brush", "title": "Finishing & renovation", "text": "Tiles, woodwork, kitchens, bathrooms and complete makeovers." },
+    { "icon": "map", "title": "Plot + build packages", "text": "Buy a verified plot through us and build with a fixed-scope estimate." }
+  ],
+  "process": [
+    { "title": "Consultation", "text": "Share your plot, budget and wish-list on WhatsApp or in our office." },
+    { "title": "Design & estimate", "text": "Architectural plans, 3D elevation and a detailed bill of quantities." },
+    { "title": "Approvals", "text": "We prepare and submit drawings for society / CDA approval." },
+    { "title": "Construction", "text": "Milestone-based build with weekly photo and video updates." },
+    { "title": "Handover", "text": "Snag list, final finishing and keys — plus a structural warranty." }
+  ],
+  "portfolio": [
+    { "title": "10 Marla residence", "location": "DHA Phase 2", "year": 2025, "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "1 Kanal family home", "location": "Bahria Enclave", "year": 2025, "image": "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "5 Marla smart home", "location": "Gulberg Residencia", "year": 2024, "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Interior renovation", "location": "F-7", "year": 2024, "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Grey structure", "location": "B-17", "year": 2026, "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=70" },
+    { "title": "Kitchen makeover", "location": "E-11", "year": 2025, "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1600&q=70" }
+  ],
+  "heroImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=70"
+}

@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Brand colours are defined in tailwind.config.ts (ivory / navy / bronze). */
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-ivory text-navy font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-serif text-navy; letter-spacing: -0.01em; }
+  ::selection { background: #AA784E; color: #fff; }
+  :focus-visible { outline: 2px solid #AA784E; outline-offset: 3px; border-radius: 6px; }
+  input[type="range"] { accent-color: #082B36; }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-soft px-5 py-3 text-sm font-semibold transition duration-200 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-navy { @apply btn bg-navy text-white hover:bg-navy-600 hover:-translate-y-0.5 shadow-card; }
+  .btn-bronze { @apply btn bg-bronze text-white hover:bg-bronze-600 hover:-translate-y-0.5 shadow-card; }
+  .btn-outline { @apply btn border border-navy/20 bg-white text-navy hover:border-navy hover:-translate-y-0.5; }
+  .btn-ghost-light { @apply btn border border-white/25 text-white hover:bg-white/10; }
+  .btn-wa { @apply btn bg-[#1FAF54] text-white hover:bg-[#178f44] hover:-translate-y-0.5; }
+  .chip { @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3.5 py-1.5 text-xs font-medium text-navy transition hover:border-bronze hover:text-bronze; }
+  .chip-active { @apply border-navy bg-navy text-white hover:text-white hover:border-navy; }
+  .pill { @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em]; }
+  .card { @apply rounded-card bg-white shadow-card; }
+  .input { @apply w-full rounded-soft border border-line bg-white px-3.5 py-3 text-sm text-navy placeholder:text-navy/40 transition focus:border-bronze focus:outline-none focus:ring-2 focus:ring-bronze/25; }
+  .label { @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-navy/60; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-bronze; }
+  .section { @apply py-16 md:py-24; }
+  .em { @apply italic text-bronze; }
+}
+
+/* Skeleton shimmer */
+.skeleton { position: relative; overflow: hidden; background: #EDE4D3; }
+.skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); animation: shimmer 1.4s infinite; }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+
+/* ---------- Leaflet price pins ---------- */
+.kv-pin-wrap { background: transparent !important; border: 0 !important; }
+.kv-pin { position: relative; display: inline-flex; transform: translate(-50%, -100%); white-space: nowrap; }
+.kv-pin > span {
+  display: inline-block; background: #082B36; color: #fff; font: 600 11px/1 var(--font-sans), sans-serif;
+  padding: 6px 9px; border-radius: 999px; box-shadow: 0 6px 16px rgba(8,43,54,.28);
+  transition: background .2s, transform .2s; border: 2px solid #fff;
+}
+.kv-pin > span::after { content: ""; position: absolute; left: 50%; bottom: -5px; width: 8px; height: 8px; background: inherit; transform: translateX(-50%) rotate(45deg); border-right: 2px solid #fff; border-bottom: 2px solid #fff; }
+.kv-pin.drop { animation: pinDrop .65s cubic-bezier(.3,1.5,.5,1) both; }
+.kv-pin.is-active > span { background: #AA784E; transform: scale(1.12); }
+.kv-pin.is-sold > span { background: #6b7f86; }
+@keyframes pinDrop { 0% { transform: translate(-50%, -260%); opacity: 0; } 60% { transform: translate(-50%, -90%); opacity: 1; } 80% { transform: translate(-50%, -106%); } 100% { transform: translate(-50%, -100%); } }
+.leaflet-container { font-family: var(--font-sans), sans-serif; background: #EDE4D3; }
+.leaflet-popup-content-wrapper { border-radius: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* Hero search select (borderless, sits inside a labelled box) */
+.field-select { width: 100%; appearance: none; background: transparent; padding: 2px 22px 2px 0; font-size: 14px; font-weight: 600; color: #082B36; outline: none; cursor: pointer; }
+
+/* Warm, slightly muted map tiles to sit on the ivory palette */
+.leaflet-tile-pane { filter: saturate(.7) sepia(.12) brightness(1.02); }
+
+/* Dual-handle range slider (two overlaid inputs) */
+.dual-range { position: relative; height: 28px; }
+.dual-range input[type="range"] { position: absolute; inset: 0; width: 100%; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; height: 28px; }
+.dual-range input[type="range"]::-webkit-slider-runnable-track { height: 4px; background: transparent; }
+.dual-range input[type="range"]::-moz-range-track { height: 4px; background: transparent; }
+.dual-range input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; height: 22px; width: 22px; margin-top: -9px; border-radius: 999px; background: #fff; border: 2px solid #082B36; box-shadow: 0 4px 10px rgba(8,43,54,.2); cursor: grab; }
+.dual-range input[type="range"]::-moz-range-thumb { pointer-events: auto; height: 18px; width: 18px; border-radius: 999px; background: #fff; border: 2px solid #082B36; box-shadow: 0 4px 10px rgba(8,43,54,.2); cursor: grab; }
+.dual-range input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 3px solid #AA784E; outline-offset: 2px; }
+.dual-range input[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid #AA784E; outline-offset: 2px; }
