@@ -46,9 +46,9 @@ export default function HomePage() {
               <Link
                 key={t.type}
                 href={`/properties?type=${t.type}`}
-                className="group flex flex-col rounded-card border border-transparent bg-white p-5 shadow-card transition duration-300 hover:-translate-y-1.5 hover:border-bronze/40 hover:shadow-soft"
+                className="group flex flex-col rounded-card border border-line/70 bg-gradient-to-br from-white to-ivory-50 p-5 shadow-card transition duration-300 hover:-translate-y-1.5 hover:border-bronze/50 hover:shadow-soft"
               >
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-ivory text-navy transition group-hover:bg-navy group-hover:text-white">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-ivory text-navy ring-1 ring-navy/[0.04] transition duration-300 group-hover:rotate-[-4deg] group-hover:bg-navy group-hover:text-white">
                   <Icon name={t.icon} size={22} />
                 </span>
                 <span className="mt-5 font-serif text-lg text-navy">{TYPE_LABELS[t.type]}</span>
